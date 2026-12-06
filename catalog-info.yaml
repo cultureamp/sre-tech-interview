@@ -10,11 +10,11 @@ metadata:
   tags:
     - asset-criticality-low
     - camp-sre
-    - data-classification-public # TODO confirm: repo is public
+    - data-classification-none
   annotations:
     github.com/project-slug: cultureamp/sre-tech-interview
     github.com/team-slug: cultureamp/sre-enablement
 spec:
   type: documentation
-  lifecycle: production # TODO confirm
+  lifecycle: experimental
   owner: sre-enablement
