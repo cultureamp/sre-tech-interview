@@ -3,7 +3,7 @@ kind: Component
 metadata:
   name: sre-tech-interview
   description: >-
-    Technical interview exercise for SRE candidates. # TODO confirm: README is under ops/, not the root
+    Comment Vibe API, the sample service and CDK deployment used in SRE technical interviews.
   links:
     - title: Source
       url: https://github.com/cultureamp/sre-tech-interview
