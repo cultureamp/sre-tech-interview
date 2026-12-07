@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sre-tech-interview
+  description: >-
+    Comment Vibe API, the sample service and CDK deployment used in SRE technical interviews.
+  links:
+    - title: Source
+      url: https://github.com/cultureamp/sre-tech-interview
+  tags:
+    - asset-criticality-low
+    - camp-sre
+    - data-classification-none
+  annotations:
+    github.com/project-slug: cultureamp/sre-tech-interview
+    github.com/team-slug: cultureamp/sre-enablement
+spec:
+  type: service
+  lifecycle: experimental
+  owner: sre-enablement
