@@ -15,6 +15,6 @@ metadata:
     github.com/project-slug: cultureamp/sre-tech-interview
     github.com/team-slug: cultureamp/sre-enablement
 spec:
-  type: documentation
+  type: service
   lifecycle: experimental
   owner: sre-enablement
